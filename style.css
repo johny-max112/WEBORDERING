@@ -1,0 +1,117 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #fff6ec, #ffe0cc);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+
+h1, h2 {
+  color: #d35400;
+  margin-top: 30px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+
+form {
+  background: #ffffff;
+  width: 400px;
+  margin: 30px auto;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 10px;
+  color: #2c3e50;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 15px;
+  transition: 0.3s;
+  font-family: inherit;
+}
+
+input:focus, select:focus {
+  border-color: #e67e22;
+  outline: none;
+  box-shadow: 0 0 6px rgba(230, 126, 34, 0.6);
+}
+
+
+input[type="radio"] {
+  margin-right: 8px;
+}
+
+label[for="gcash"],
+label[for="maya"],
+label[for="cod"] {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+
+input[type="submit"] {
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 20px;
+  width: 100%;
+  transition: 0.3s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+input[type="submit"]:hover {
+  background-color: #d35400;
+  transform: translateY(-2px);
+}
+
+
+a.btn {
+  display: inline-block;
+  background-color: #e67e22;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+a.btn:hover {
+  background-color: #d35400;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+
+img {
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  margin-top: 20px;
+}
